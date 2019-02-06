@@ -13,3 +13,4 @@ Kommandozeile steht.
 Nachdem der Client startbereit ist, können Sie sich wieder dem Dialog zuwenden. 
 Um den Dialog zu starten, müssen Sie nur auf den Button „Ausführen“ oben in der Leiste des eben geöffneten DialogOS klicken. 
 ![](https://i.ibb.co/VBSbJvf/Ausf-hren.png)
+Dann startet der Dialog.
