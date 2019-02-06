@@ -6,9 +6,8 @@ r2/jython-demo-client-master/jython-demo-clientmaster_neueLektion/Lektionen/alle
 Das sieht dann in etwa so aus:
 ![](https://i.ibb.co/H2BjCdL/pfade.png)
 
-Das starten des Clients funktioniert über die Kommandozeile. Zuerst bewegst du dich
-in das Verzeichnis, in dem sich der Client befindet, also
-„C:\Users\marc_\Desktop\Dialogsysteme\Vokabeltrainer\Vokabeltrainer_halbfinal\jyt
-hon-demo-client-master_Client“(sofern an der Ordnerstruktur der entpackten .zipDatei nichts geändert wurde). Im Ordner angekommen, gibst du den Befehl „gradlew
-runClient“ ein und wartest, bis der auf dem Bild sichtbare Text in der
+Das starten des Clients funktioniert über die Kommandozeile (Zum Öffnen der Kommandozeile gibt es hier mehr: [Link einfügen]). Zuerst bewegen Sie sich mit dem Kommandozeilenbefehl "cd [Pfad]" in das Verzeichnis, in dem sich der Client befindet, also „C:\Users\marc_\Desktop\Dialogsysteme\Vokabeltrainer\Vokabeltrainer_halbfinal\jyt
+hon-demo-client-master_Client“(sofern an der Ordnerstruktur der entpackten .zipDatei nichts geändert wurde). Im Ordner angekommen, geben Sie den Befehl „gradlew runClient“ ein und warten, bis der auf dem Bild sichtbare Text in der
 Kommandozeile steht.
+![](https://i.ibb.co/Z1Z023V/shell.png)
+Nachdem der Client startbereit ist, können Sie sich wieder dem Dialog zuwenden.
