@@ -10,4 +10,4 @@ In dem Feld auf der rechten Seite werden die bereits gespeicherten Listen angeze
 Button „Tabelle leeren“ leeren Sie einfach die Felder der Tabelle.
 In das Textfeld oben rechts können Sie Wörter eingeben, die Sie durch Klicken des
 „Uebersetzen“-Buttons übersetzen lassen können. Die letzten übersetzten Wörter
-werden automatisch in der Lektion "nachgeschlagen_1" gespeichert. Sobald "nachgeschlagen_1" voll ist, wird "nachgeschlagen_2" erstellt und so weiter. 
+werden automatisch in der Lektion "nachgeschlagen_1" gespeichert. Sobald "nachgeschlagen_1" voll ist (50 Wörter), wird "nachgeschlagen_2" erstellt und so weiter. 
