@@ -2,7 +2,7 @@
 ## Inhalt
 * [Installieren der Dateien](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Installieren-der-Dateien)
 * [Den Dialog öffnen](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Den-Dialog-starten)
-* [Der Clienten starten]
+* [Der Clienten starten](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Den-Client-starten)
 * Die Vokabellisten
 * Die Abfrage
 * Das Wörterbuch
