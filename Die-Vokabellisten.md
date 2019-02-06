@@ -2,7 +2,7 @@
 (Kommandobeispiele: "Vokabellisten verwalten","Ich möchte meine Vokabellisten verwalten", "Vokabellisten")
 
 Hier können Sie verschiedenste Lektionen erstellen. Hierzu müssen Sie einfach im
-Textfeld oben links den Namen der Lektion eingeben(ein Wort ohne Umlaute oder ß) und die
+Textfeld oben links den Namen der Lektion eingeben (ein Wort ohne Umlaute oder ß) und die
 Deutschen Wörter und deren Englische Entsprechungen in die jeweiligen Spalten der
 Tabelle eintragen. **Bevor Sie die Lektion speichern drücken Sie bitte unbedingt die Entertaste**. Zum schluss klicken Sie auf den Button „Lektion speichern/resetten“. Zum Resetten folgt später mehr. Die maximale Länge einer Vokabelliste beträgt 50 Wörter.
 
