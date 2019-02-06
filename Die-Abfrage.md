@@ -1,5 +1,6 @@
 ![](https://i.ibb.co/j6vcJrj/Abfrage.png)
 (Kommandobeispiele: "Frag mich ab", "Abfrage(n)")
+
 Das ist der Hauptteil des Vokabeltrainers: Der tatsächliche Trainer. Hier können Sie dich die Vokabeln aus den erstellten Listen von DialogOS abfragen lassen. Im Feld auf der rechten Seite steht wieder eine Liste der vorhandenen
 Lektionen. Der Dialog fragt Sie, welche davon Sie öffnen willst. Sie brauchen ihm nur den Namen der betreffenden Lektion zu nennen und die Abfrage beginnt. Sie können sich von Deutsch nach Englisch und von Englisch nach Deutsch abfragen
 lassen.
