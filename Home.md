@@ -1,6 +1,6 @@
 # Wilkommen bei der Vokabeltrainer Doku!
 ## Inhalt
-* Installieren der Dateien
+* [Installieren der Dateien](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Installieren-der-Dateien)
 * Den Dialog starten
 * Der Client
 * Die Vokabellisten
