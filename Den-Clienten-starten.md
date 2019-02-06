@@ -10,4 +10,6 @@ Das starten des Clients funktioniert über die Kommandozeile (Zum Öffnen der Ko
 hon-demo-client-master_Client“(sofern an der Ordnerstruktur der entpackten .zipDatei nichts geändert wurde). Im Ordner angekommen, geben Sie den Befehl „gradlew runClient“ ein und warten, bis der auf dem Bild sichtbare Text in der
 Kommandozeile steht.
 ![](https://i.ibb.co/Z1Z023V/shell.png)
-Nachdem der Client startbereit ist, können Sie sich wieder dem Dialog zuwenden.
+Nachdem der Client startbereit ist, können Sie sich wieder dem Dialog zuwenden. 
+Um den Dialog zu starten, müssen Sie nur auf den Button „Ausführen“ oben in der Leiste des eben geöffneten DialogOS klicken. 
+![](https://i.ibb.co/VBSbJvf/Ausf-hren.png)
