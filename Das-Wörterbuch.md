@@ -9,3 +9,4 @@ Wenn Sie das Wörterbuch zuerst öffnen, wird es, wie oben im Bild gezeigt, leer
 dargestellt. Das ändert sich allerdings, wenn Sie den Cursor in das Fenster bewegen.
 Dann sieht das ganze so aus:
 ![](https://i.ibb.co/St2kBG3/wb-b.png)
+*Das Wörterbuch startbereit*
