@@ -8,4 +8,5 @@ markiert. Dann wählst du in der Ordnerstruktur den gewünschten Dialog aus
 ![](https://i.ibb.co/dKCQGPG/doku1.png)
 
 * 2) Klicke auf die Datei „Hauptmenü“im Ordner „Vokabeltrainer2“. Diese wird dann in DialogOS geöffnet.
+
 Die erste Variante ist zwar ein wenig aufwändiger als die Zweite, dafür zuverlässiger.
