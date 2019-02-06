@@ -5,4 +5,4 @@
 * [Der Clienten starten](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Den-Clienten-starten)
 * [Die Vokabellisten](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Die-Vokabellisten)
 * [Die Abfrage](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Die-Abfrage)
-* [Das Wörterbuch](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/_new)
+* [Das Wörterbuch](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Das-W%C3%B6rterbuch)
