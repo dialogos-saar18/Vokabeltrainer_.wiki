@@ -1,5 +1,5 @@
 Bevor Sie den Dialog starten können, müssen Sie erst den Client starten.
-Davor müssen Sie zuerst in der Python-Datei "client_ak.py", die Sie zusammen mit dem  den Wert der Variable
+Davor müssen Sie zuerst in der Python-Datei "client_final.py", die Sie zusammen mit dem  den Wert der Variable
 "url" zu "jdbc:sqlite:" gefolgt von dem Pfad auf dem die Datei "Lektionen.db" auf
 Ihrem PC liegt (z.B. "jdbc:sqlite:C:/Users/marc_/Desktop/Dialogsysteme/Vokabeltrainer/VokTrainer2/Vokabeltrainer2/jython-demo-client-master/Lektionen.db" und den Wert der Variable "pfad" zum Pfad zur Datei "alleLektionen" gefolgt von ihrem Dateinamen ("C:/Users/marc_/Desktop/Dialogsysteme/Vokabeltrainer/VokTrainer2/Vokabeltraine
 r2/jython-demo-client-master/jython-demo-clientmaster_neueLektion/Lektionen/alleLektionen") ändern. Dabei ist zu beachten, dass alle Backslashes in den Pfaden durch normale Slashes zu ersetzen sind.
