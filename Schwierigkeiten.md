@@ -3,4 +3,8 @@
 ### Abfrage
 
 ### Wörterbuch
-Das Wörterbuch 
+
+
+
+
+Autor: Marc Altmeyer 
