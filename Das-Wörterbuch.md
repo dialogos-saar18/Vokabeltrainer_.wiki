@@ -12,3 +12,6 @@ Dann sieht das ganze so aus:
 Nun können Sie ein deutsches Wort in das Textfeld eingeben und auf den Button
 darunter klicken. Der Dialog wird Ihnen dann die englische Übersetzung des Worts
 vorlesen.
+
+
+Autor: Leonie Harter
