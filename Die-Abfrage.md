@@ -7,3 +7,6 @@ lassen.
 
 In dem Feld links werden während der Abfrage die gefragten Wörter in Verbindung mit einem Feedback (O wenn das korrekte Wort in einer bestimmten Zeitspanne geantwortet wird, X wenn die richtige Antwort nicht rechtzeitig genannt wird)
 angezeigt. Das Feedback wird in der Lektion gespeichert. Wenn Sie sich die gleiche Lektion erneut abfragen lassen, werden nur die als falsch klassifizierten Wörter gefragt. Wollen Sie sich wieder alle Wörter abfragen lassen, müssen Sie die Lektion bei den Vokabellisten laden und resetten.
+
+
+Autor: Marc Altmeyer
