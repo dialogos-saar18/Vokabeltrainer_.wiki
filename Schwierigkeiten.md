@@ -6,7 +6,8 @@ Außerdem muss der User im letzten Feld der Tabelle die Enter-Taste drücken, wa
 
 ### Abfrage
 Bei der Abfrage war es problematisch, dass das Aussprachewörterbuch bei jedem Aufruf die Anzahl der Einträge verdoppelt hat, was eine sehr hohe Ladezeit in den Spracherkennerknoten verursacht hat. <br>
-Des Weiteren war es 
+Des Weiteren ist das oben erwähnte Aussprachewörterbuch von DialogOS ziemlich eingeschränkt. Das führt dazu, dass dem Benutzer möglicherweise Fehlermeldungen angezeigt werden, die er durch das Eintragen des Wortes in das Wörterbuch beheben müsste. Das ist jedoch zu aufwändig um es einem User zuzumuten. Außerdem ist es für einen Laien nicht besonders einfach, Fehlermeldungen zu lesen.<br>
+Zu guter Letzt neigt DialogOS noch dazu, den Dialog beim Aufrufen des ersten Spracherkenners in der Abfrage ohne Fehlermeldung zu beenden, wofür wir auch noch weder eine Lösung noch eine Ursache gefunden haben.
 
 ### Wörterbuch
 
