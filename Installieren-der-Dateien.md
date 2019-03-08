@@ -8,3 +8,7 @@ Die Installation wird Sie an einer Stelle fragen, welche Plugins Sie installiere
 Sollten Sie beim Öffnen von DialogOS folgende Fehlermeldung bekommen:
 ![](https://i.ibb.co/yFJ42k3/error.jpg), 
 müssen Sie Java deinstallieren und auf der Seite "https://java.com/de/download/" neu herunterladen, dann sollte es funktionieren.
+
+
+
+Autor: Marc Altmeyer
