@@ -6,3 +6,5 @@ Die Abfrage sollte von Englisch nach Deutsch und von Deutsch nach Englisch funkt
 
 ### Klassische Wörterbuchfunktion
 Als zusätzliche Funktion wollten wir ein klassisches Wörterbuch hinzufügen, das im Internet die Übersetzung einer Vokabel sucht und einem dann vorliest.
+
+Autor: Leonie Harter
