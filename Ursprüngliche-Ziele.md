@@ -1,1 +1,1 @@
-todo
+# Klassische Wörterbuchfunktion
