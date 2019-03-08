@@ -1,5 +1,7 @@
 ### Wörterbuch optimieren
-
+Einer unserer Folgeschritte wird es sein, das Wörterbuch zu verbessern. Hierzu wollen wir unter Anderem das Ambiguitätenproblem lösen, damit der User auch problemlos nach Wörtern suchen kann, die im Moment noch problematisch sind. <br>
+Außerdem ist die Nachschlagefunktion aufgrund der etwas komplizierteren Struktur der API bisher nur in eine Richtung, nämlich von Deutsch nach Englisch, möglich. In Zukunft wollen wir versuchen, auch eine Suche in die Gegenrichtung zu ermöglichen.<br>
+Weiterhin wäre es eine gute Idee, wenn es möglich wäre, sich vom Wörterbuch Beispielsätze für die einzelnen Wörter ausgeben zu lassen.
 
 ### Abfragefeedback verschönern
 
