@@ -10,7 +10,8 @@ Des Weiteren ist das oben erwähnte Aussprachewörterbuch von DialogOS ziemlich 
 Zu guter Letzt neigt DialogOS noch dazu, den Dialog beim Aufrufen des ersten Spracherkenners in der Abfrage ohne Fehlermeldung zu beenden, wofür wir auch noch weder eine Lösung noch eine Ursache gefunden haben.
 
 ### Wörterbuch
-
+Das Wörterbuch stellte uns unter Anderem vor das Problem, dass die Jythons Kodierung normalerweise nicht in der Lage ist, Umlaute zu verarbeiten, deutsche Worte jedoch sehr wohl Umlaute beinhalten können. Das ließ sich umgehen, indem wir die Umlaute direkt nachdem sie dem Client übergeben wurden in 'ae','ue' und 'oe' und das 'ß' in 'ss' umwandeln, womit sowohl die verwendete API als auch Jython arbeiten können. <br>
+Das größte Problem des Wörterbuchs sind jedoch Ambiguitäten, die einmal zwischen verschiedenen Wortarten (das Verb 'fragen' - to ask und das Nomen 'Fragen' - questions) und zwischen Wörtern, die in beiden Sprachen vorkommen (das Deutsche 'Fuss' - foot und das Englische 'fuss' - Aufregung/Lärm) auftreten kann. Auch hierfür haben wir leider noch keine Lösung gefunden.
 
 
 
