@@ -4,12 +4,12 @@ Außerdem ist die Nachschlagefunktion aufgrund der etwas komplizierteren Struktu
 Weiterhin wäre es eine gute Idee, wenn es möglich wäre, sich vom Wörterbuch Beispielsätze für die einzelnen Wörter ausgeben zu lassen.
 
 ### Abfragefeedback verschönern
-
+Das Feedback für die Abfrage wird zur Zeit durch ein einfaches 'O' für 'Richtig' und ein 'X' für 'Falsch' dargestellt. In  Zukunft wollen wir versuchen, eine schönere Darstellung zum Beispiel durch Symbole oder eine farbige Codierung zu implementieren. 
 
 ### Pfad automatisch im Code anpassen
 
 
-### Weitere Fragen
+### Weitere Sprachen
 
 
 
