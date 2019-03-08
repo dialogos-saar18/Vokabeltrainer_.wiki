@@ -10,3 +10,7 @@ markiert. Dann wählen Sie in der Ordnerstruktur den gewünschten Dialog aus
 * 2) Klicken Sie auf die Datei „Hauptmenü“ im Ordner „Vokabeltrainer2“. Diese wird dann in DialogOS geöffnet.
 
 Die erste Variante ist zwar ein wenig aufwändiger als die Zweite, funktioniert dafür aber zuverlässiger.
+
+
+
+Autor: Leonie Harter
