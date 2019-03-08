@@ -2,6 +2,6 @@
 * [Userstories](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Userstories)
 * [Jetzige Situation](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Jetzige-Situation)
 * [Struktur des Projekts]()
-* [Schwierigkeiten]()
+* [Schwierigkeiten](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Schwierigkeiten)
 * [Ideen für die Zukunft](https://github.com/dialogos-saar18/Vokabeltrainer_/wiki/Ideen-f%C3%BCr-die-Zukunft)
 
