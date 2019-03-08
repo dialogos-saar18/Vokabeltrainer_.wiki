@@ -32,3 +32,6 @@ DialogOS: Falsch<br>
 
 ### Wörterbuch
 TODO
+
+
+Autor: Marc Altmeyer
