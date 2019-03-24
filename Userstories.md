@@ -31,7 +31,21 @@ DialogOS: Falsch<br>
 *Feedback erscheint im Fenster*
 
 ### Wörterbuch
-TODO
+Wenn ich meine Lieblingsserie schaue höre ich manchmal englische Wörter, deren Bedeutung ich nicht kenne. Da ich diese Wörter nur höre, weiß ich dann nicht, wie sie geschrieben werden, weshalb ich sie nicht auf normalem Wege nachschlagen kann. Da wäre ein entsprechendes Dialogsystem sehr hilfreich, dem ich die Vokabeln dann einfach sagen kann.
+
+S: Hallo, was kann ich für Dich tun? <br>
+U: Ich brauche ein Wörterbuch!<br>
+S: Brauchst du ein Deutsch-Englisch oder ein Englisch-Deutsch Wörterbuch?<br>
+U: Englisch-Deutsch<br>
+S: Nenne mir das Wort<br>
+U: Unabashed<br>
+S: Unerschrocken, ungeniert, unverfroren<br>
+S: Willst du noch ein Wort wissen?<br>
+U: Nonplussed<br>
+S: Verblüfft, verlegen<br>
+S: Willst du noch ein Wort wissen?<br>
+U: Nein, danke<br>
+S: Okay. Auf Wiedersehen
 
 
 Autor: Marc Altmeyer
