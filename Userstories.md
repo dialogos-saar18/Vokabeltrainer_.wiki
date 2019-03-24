@@ -31,7 +31,7 @@ DialogOS: Falsch<br>
 *Feedback erscheint im Fenster*
 
 ### Wörterbuch
-Wenn ich meine Lieblingsserie schaue höre ich manchmal englische Wörter, deren Bedeutung ich nicht kenne. Da ich diese Wörter nur höre, weiß ich dann nicht, wie sie geschrieben werden, weshalb ich sie nicht auf normalem Wege nachschlagen kann. Da wäre ein entsprechendes Dialogsystem sehr hilfreich, dem ich die Vokabeln dann einfach sagen kann.
+"Wenn ich meine Lieblingsserie schaue höre ich manchmal englische Wörter, deren Bedeutung ich nicht kenne. Da ich diese Wörter nur höre, weiß ich dann nicht, wie sie geschrieben werden, weshalb ich sie nicht auf normalem Wege nachschlagen kann. Da wäre ein entsprechendes Dialogsystem sehr hilfreich, dem ich die Vokabeln dann einfach sagen kann."
 
 S: Hallo, was kann ich für Dich tun? <br>
 U: Ich brauche ein Wörterbuch!<br>
