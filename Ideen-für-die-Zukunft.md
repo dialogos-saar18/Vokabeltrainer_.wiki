@@ -10,7 +10,9 @@ Das Feedback für die Abfrage wird zur Zeit durch ein einfaches 'O' für 'Richti
 Wie der Funktionsdokumentation zu entnehmen ist, muss der Benutzer um den Clienten des Vokabeltrainers starten zu können den Dateipfad zu der benutzten Datenbank im Jython Clienten ändern. Für Benutzer die vorher noch nie programmiert haben, ist das ziemlich kompliziert. Deshalb werden wir den Clienten für die Zukunft so umschreiben, dass das ändern des Pfades nicht mehr nötig sein wird um mit dem Trainer zu arbeiten. 
 
 ### Weitere Sprachen
-Da DialogOS bisher nur deutsche, englische und französische Sprachsynthese anbietet, funktioniert der Vokabeltrainer nur 
+Da DialogOS bisher nur deutsche, englische und französische Sprachsynthese anbietet, funktioniert der Vokabeltrainer nur in den Sprachen Deutsch und Englisch. Für einen Vokabeltrainer wäre es jedoch gut, wenn weitere Sprachen möglich wären. 
+
+
 
 
 Autor: Marc Altmeyer
